@@ -1,0 +1,37 @@
+[
+  {
+    "username": "admin",
+    "password_hash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "role": "admin",
+    "team": "admin",
+    "display_name": "Yonetici"
+  },
+  {
+    "username": "hukuk",
+    "password_hash": "9aae496fe0213f71376be847cd482e78eb8cce4f8e212aec8e2315ff9d55e20a",
+    "role": "team",
+    "team": "hukuk",
+    "display_name": "Hukuk Ekibi"
+  },
+  {
+    "username": "ik",
+    "password_hash": "2ab39d6f827116f2ff10a794dea3f40a9105ca8154ff5bd33135e325f8380f87",
+    "role": "team",
+    "team": "ik",
+    "display_name": "IK Ekibi"
+  },
+  {
+    "username": "teknik",
+    "password_hash": "a6dc10487bbd16f99ab6e2ea81aff77d0a0affcf5111a17008c08b9651bc55d6",
+    "role": "team",
+    "team": "teknik",
+    "display_name": "Teknik Ekip"
+  },
+  {
+    "username": "misafir",
+    "password_hash": "4d2909525e266f65f1df6c42eadd35a0d740f4edc20b918d35dfc68d56d3ff4a",
+    "role": "guest",
+    "team": "shared",
+    "display_name": "Misafir"
+  }
+]
